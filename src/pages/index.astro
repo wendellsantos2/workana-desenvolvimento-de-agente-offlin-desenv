@@ -1,0 +1,34 @@
+---
+import '../styles/global.css';
+
+const title = "Desenvolvimento de Agente Offline para Gestão de Rotinas Pessoais";
+const technology = "python";
+const description = "Busco um desenvolvedor para criar um agente de produtividade que funcione offline, auxiliando na organização e gestão de rotinas semanais e anuais. Este agente deve ser capaz de gerenciar tarefas, lembretes e eventos, com a possibilidade de integração para envio de notificações ou sincronização com plataformas como WhatsApp ou Google Agenda. O foco principal é a funcionalidade offline para garantir a acessibilidade e a eficiência na gestão de compromissos pessoais, mesmo sem conexão constante à internet. O projeto envolve a concepção, desenvolvimento e implementação de um sistema robusto e intuitivo para otimizar a organização do dia a dia.Categoria: TI e ProgramaçãoSubcategoria: Inteligência ArtificialTamanho do projeto: Pequeño";
+---
+
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <main class="container">
+      <span class="badge">{technology} • Astro</span>
+      <h1>{title}</h1>
+      <p class="description">{description}</p>
+      <div class="actions">
+        <button id="demo-btn" type="button">Testar Protótipo</button>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+    <script>
+      document.getElementById('demo-btn')?.addEventListener('click', () => {
+        const status = document.getElementById('status');
+        if (status) {
+          status.textContent = 'Protótipo Astro ativo e pronto para demonstração!';
+        }
+      });
+    </script>
+  </body>
+</html>
